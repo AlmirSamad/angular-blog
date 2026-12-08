@@ -4,6 +4,6 @@ import { Component } from '@angular/core';
   selector: 'app-small-card',
   imports: [],
   templateUrl: './small-card.html',
-  styleUrl: './small-card.css',
+  styleUrls: ['./small-card.css', './small-card.responsive.css'],
 })
 export class SmallCard {}

@@ -1,0 +1,32 @@
+@media screen and (max-width: 1159px) {
+  .container__small-card {
+    width: 100%;
+  }
+
+  .container__small-card-content {
+    align-items: center;
+    gap: clamp(12px, 3vw, 20px);
+  }
+
+  .small-card__photo {
+    flex: 0 0 min(38%, 200px);
+    min-width: 0;
+  }
+
+  .small-card__photo > img {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    margin-right: 0;
+  }
+
+  .small-card__title {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .small-card__title > h1 {
+    font-size: clamp(1rem, 4vw, 1.5rem);
+  }
+}

@@ -4,6 +4,6 @@ import { Component } from '@angular/core';
   selector: 'app-menu-bar',
   imports: [],
   templateUrl: './menu-bar.html',
-  styleUrl: './menu-bar.css',
+  styleUrls: ['./menu-bar.css', './menu-bar.responsive.css'],
 })
 export class MenuBar {}

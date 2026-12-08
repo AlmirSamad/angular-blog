@@ -1,0 +1,22 @@
+@media screen and (max-width: 1159px) {
+  .container__big-card {
+    width: 100%;
+    height: auto;
+    margin-inline: 0;
+  }
+
+  .big-card__photo {
+    width: 100%;
+  }
+
+  .big-card__photo > img {
+    display: block;
+    min-width: 0;
+    height: auto;
+  }
+
+  .big-card__title,
+  .big-card__description {
+    overflow-wrap: anywhere;
+  }
+}

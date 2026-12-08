@@ -11,3 +11,13 @@ header{
   display: flex;
   justify-content: center;
 }
+
+@media screen and (max-width: 1159px) {
+  .container__articles {
+    flex-direction: column;
+    gap: 24px;
+    max-width: 748px;
+    margin-inline: auto;
+    padding-inline: clamp(12px, 3vw, 24px);
+  }
+}

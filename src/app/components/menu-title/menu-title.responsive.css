@@ -1,0 +1,17 @@
+@media screen and (max-width: 1125px) {
+  .container__menu-title {
+    padding-inline: clamp(12px, 3vw, 24px);
+  }
+
+  .container__menu-title > h1 {
+    display: block;
+    margin-block: clamp(8px, 2vw, 15px);
+    font-size: clamp(1.75rem, 12vw, 135px);
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .container__menu-title > hr {
+    margin-top: clamp(8px, 2vw, 20px);
+  }
+}
