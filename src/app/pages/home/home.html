@@ -1,25 +1,22 @@
 <app-menu-title></app-menu-title>
 <div class="container__articles">
   <div class="articles__main">
-    <app-big-card
-      id="1"
-      photoCover="/noticia-rio-negro.png"
-      cardTitle="Teste do titulo do big card"
-      cardDescription="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. "
-    ></app-big-card>
+    @if (featuredArticle; as article) {
+      <app-big-card
+        [id]="article.id"
+        [photoCover]="article.photo"
+        [cardTitle]="article.title"
+        [cardDescription]="article.description"
+      ></app-big-card>
+    }
   </div>
   <div class="articles__others">
-    <app-small-card
-      smallphotoCover="/small-card-teatro-amazonas.jpg"
-      smallCardTitle="Teatro Amazonas ao anoitecer"
-    ></app-small-card>
-    <app-small-card
-      smallphotoCover="/small-card-encontro-das-aguas.jpg"
-      smallCardTitle="Encontro das Águas visto de cima"
-    ></app-small-card>
-    <app-small-card
-      smallphotoCover="/small-card-tambaqui-na-brasa.jpg"
-      smallCardTitle="Tambaqui na brasa nos mercados de Manaus"
-    ></app-small-card>
+    @for (article of otherArticles; track article.id) {
+      <app-small-card
+        [id]="article.id"
+        [smallphotoCover]="article.photo"
+        [smallCardTitle]="article.title"
+      ></app-small-card>
+    }
   </div>
 </div>
